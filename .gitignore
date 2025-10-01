@@ -1,0 +1,48 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# --- Virtual environments ---
+venv/
+.envrc
+.venv/
+env/
+ENV/
+
+# --- Environment / Secrets ---
+.env
+*.key
+*.pem
+*.json
+
+# --- Logs / Cache ---
+*.log
+*.out
+*.err
+*.sqlite3
+*.db
+.cache/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- VSCode / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- CrewAI specific cache ---
+crewai/.cache/
+crewai/__pycache__/
